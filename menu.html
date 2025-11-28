@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - MotivLab Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-left">
+                <span>📞 +234 803 456 7890</span>
+                <span>📍 Lagos, Nigeria</span>
+            </div>
+            <div class="top-bar-right">
+                <span>⏰ Open: 8AM - 10PM</span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h2>🍽️ MotivLab</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="order.html" class="btn-order">Order Now</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>Our Menu</h1>
+        <p>Authentic Nigerian & Continental Cuisine</p>
+    </section>
+
+    <section class="menu-section">
+        <div class="container">
+            <div class="menu-filter">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="nigerian">Nigerian Dishes</button>
+                <button class="filter-btn" data-category="soups">Soups & Swallow</button>
+                <button class="filter-btn" data-category="fastfood">Fast Food</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+                <button class="filter-btn" data-category="pastries">Pastries</button>
+            </div>
+
+            <!-- Nigerian Dishes -->
+            <div class="menu-category" data-category="nigerian">
+                <h2>🍛 Nigerian Dishes</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image">🍛</div>
+                        <div class="menu-details">
+                            <h3>Jollof Rice & Chicken</h3>
+                            <p>Smoky party jollof rice with fried chicken, plantain and coleslaw</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (324)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦3,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍚</div>
+                        <div class="menu-details">
+                            <h3>Fried Rice Special</h3>
+                            <p>Mixed vegetables fried rice with grilled chicken and plantain</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (289)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦3,200</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍢</div>
+                        <div class="menu-details">
+                            <h3>Suya Platter</h3>
+                            <p>Spicy grilled beef suya with onions, tomatoes and pepper sauce</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (412)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦2,800</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🫘</div>
+                        <div class="menu-details">
+                            <h3>Beans & Plantain (Ewa Agoyin)</h3>
+                            <p>Soft honey beans with fried plantain and special pepper sauce</p>
+                            <div class="rating">⭐⭐⭐⭐☆ (256)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦2,000</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🌽</div>
+                        <div class="menu-details">
+                            <h3>Corn & Pear (Ube Agwa)</h3>
+                            <p>Roasted corn with fresh coconut or African pear</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (178)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦1,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥙</div>
+                        <div class="menu-details">
+                            <h3>Shawarma</h3>
+                            <p>Chicken or beef shawarma wrap with vegetables and special sauce</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (445)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦2,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soups & Swallow -->
+            <div class="menu-category" data-category="soups">
+                <h2>🥘 Soups & Swallow</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image">🥘</div>
+                        <div class="menu-details">
+                            <h3>Egusi Soup & Pounded Yam</h3>
+                            <p>Rich egusi soup with assorted meat and smooth pounded yam</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (567)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦4,200</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥣</div>
+                        <div class="menu-details">
+                            <h3>Ogbono Soup & Garri</h3>
+                            <p>Draw ogbono soup with stockfish and eba (garri)</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (423)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦3,800</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍲</div>
+                        <div class="menu-details">
+                            <h3>Edikang Ikong & Semovita</h3>
+                            <p>Vegetable soup with assorted meat and semovita</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (389)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦4,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥘</div>
+                        <div class="menu-details">
+                            <h3>Banga Soup & Starch</h3>
+                            <p>Palm nut soup with catfish and white starch</p>
+                            <div class="rating">⭐⭐⭐⭐☆ (312)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦4,000</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍛</div>
+                        <div class="menu-details">
+                            <h3>Ofe Nsala & Fufu</h3>
+                            <p>White soup with catfish and pounded fufu</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (278)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦4,200</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥣</div>
+                        <div class="menu-details">
+                            <h3>Afang Soup & Wheat</h3>
+                            <p>Afang vegetable soup with periwinkle and wheat meal</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (345)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦4,300</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fast Food -->
+            <div class="menu-category" data-category="fastfood">
+                <h2>🍔 Fast Food</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image">🍔</div>
+                        <div class="menu-details">
+                            <h3>MotivLab Signature Burger</h3>
+                            <p>Double beef patty with cheese, lettuce, tomato and special sauce</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (498)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦3,000</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍕</div>
+                        <div class="menu-details">
+                            <h3>Chicken Pizza</h3>
+                            <p>Large chicken pizza with mixed vegetables and cheese</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (367)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦5,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍗</div>
+                        <div class="menu-details">
+                            <h3>Fried Chicken Bucket</h3>
+                            <p>6 pieces crispy fried chicken with fries and coleslaw</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (521)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦4,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🌭</div>
+                        <div class="menu-details">
+                            <h3>Hot Dog Combo</h3>
+                            <p>Beef hot dog with fries and soft drink</p>
+                            <div class="rating">⭐⭐⭐⭐☆ (234)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦2,200</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍝</div>
+                        <div class="menu-details">
+                            <h3>Spaghetti Bolognese</h3>
+                            <p>Pasta with meat sauce, served with garlic bread</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (356)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦3,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥗</div>
+                        <div class="menu-details">
+                            <h3>Caesar Salad with Grilled Chicken</h3>
+                            <p>Fresh romaine lettuce with grilled chicken and Caesar dressing</p>
+                            <div class="rating">⭐⭐⭐⭐☆ (289)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦3,200</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Drinks -->
+            <div class="menu-category" data-category="drinks">
+                <h2>🥤 Drinks & Beverages</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image">🥤</div>
+                        <div class="menu-details">
+                            <h3>Chapman</h3>
+                            <p>Nigerian special cocktail drink with mixed flavors</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (445)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦1,500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍹</div>
+                        <div class="menu-details">
+                            <h3>Zobo Drink</h3>
+                            <p>Refreshing hibiscus drink with natural flavors</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (398)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦800</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥛</div>
+                        <div class="menu-details">
+                            <h3>Kunu</h3>
+                            <p>Traditional Nigerian millet drink, chilled and refreshing</p>
+                            <div class="rating">⭐⭐⭐⭐☆ (312)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦700</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">☕</div>
+                        <div class="menu-details">
+                            <h3>Freshly Brewed Coffee</h3>
+                            <p>Premium arabica coffee, hot or iced</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (267)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦1,200</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🧋</div>
+                        <div class="menu-details">
+                            <h3>Fresh Fruit Smoothie</h3>
+                            <p>Blend of fresh fruits - mango, pineapple or strawberry</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (423)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦1,800</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥤</div>
+                        <div class="menu-details">
+                            <h3>Soft Drinks (Coke, Fanta, Sprite)</h3>
+                            <p>Chilled soft drinks - various flavors available</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (589)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pastries -->
+            <div class="menu-category" data-category="pastries">
+                <h2>🥐 Pastries & Snacks</h2>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-image">🥐</div>
+                        <div class="menu-details">
+                            <h3>Meat Pie</h3>
+                            <p>Flaky pastry filled with seasoned minced meat</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (512)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦800</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥙</div>
+                        <div class="menu-details">
+                            <h3>Chicken Pie</h3>
+                            <p>Savory pastry with chicken and vegetable filling</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (467)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦900</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🥖</div>
+                        <div class="menu-details">
+                            <h3>Sausage Roll</h3>
+                            <p>Fresh baked roll with juicy sausage center</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (489)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦700</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍪</div>
+                        <div class="menu-details">
+                            <h3>Chin Chin</h3>
+                            <p>Crunchy Nigerian snack, perfect with drinks</p>
+                            <div class="rating">⭐⭐⭐⭐☆ (378)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦600</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🍩</div>
+                        <div class="menu-details">
+                            <h3>Puff Puff</h3>
+                            <p>Sweet deep-fried dough balls, soft and fluffy</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (534)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦500</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-image">🧁</div>
+                        <div class="menu-details">
+                            <h3>Cupcakes (Assorted)</h3>
+                            <p>Freshly baked cupcakes - vanilla, chocolate, red velvet</p>
+                            <div class="rating">⭐⭐⭐⭐⭐ (423)</div>
+                            <div class="menu-footer">
+                                <span class="price">₦1,000</span>
+                                <button class="add-to-order">Add to Order</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MotivLab Restaurant</h3>
+                    <p>Serving authentic Nigerian cuisine since 2018</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">📘</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="Twitter">🐦</a>
+                        <a href="#" title="WhatsApp">💬</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Friday: 8:00 AM - 10:00 PM</li>
+                        <li>Saturday: 9:00 AM - 11:00 PM</li>
+                        <li>Sunday: 10:00 AM - 9:00 PM</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📞 +234 803 456 7890</li>
+                        <li>📧 info@motivlab.ng</li>
+                        <li>📍 15 Admiralty Way, Lekki Phase 1, Lagos</li>
+                        <li>💬 WhatsApp: +234 803 456 7890</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MotivLab Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
